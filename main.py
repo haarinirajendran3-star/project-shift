@@ -30,9 +30,11 @@ def main():
 
             if event.type == pygame.KEYDOWN:
 
+                if event.key == pygame.K_SPACE:
+                    game.player.jump()
+
                 if event.key == pygame.K_ESCAPE:
                     running = False
-
         # Update game logic
         game.update()
 
