@@ -1,0 +1,22 @@
+
+# Project SHIFT - Game Settings
+
+WIDTH = 960
+HEIGHT = 540
+
+FPS = 60
+GAME_TITLE = "PROJECT SHIFT - The Dimension Escape"
+
+# Physics
+PLAYER_SPEED = 5
+PLAYER_JUMP = -13
+GRAVITY = 0.65
+MAX_FALL_SPEED = 12
+
+# Colors (RGB)
+BACKGROUND = (10, 12, 30)
+WHITE = (240, 245, 255)
+CYAN = (0, 220, 255)
+PURPLE = (150, 70, 255)
+DARK_BLUE = (20, 30, 65)
+PLATFORM_COLOR = (35, 100, 145)
